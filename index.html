@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lander Estrellado - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certificates">Certificates</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <div class="hero-content">
+            <div class="profile-container">
+                <img src="images/profile.png" alt="Lander Estrellado" class="profile-pic">
+            </div>
+            <div class="hero-text">
+                <h1>Software/Web Developer</h1>
+                <p>Welcome to my portfolio.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn">Get in Touch</a>
+                    <a href="#projects" class="btn">View My Work</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <p>
+                   Hi! I’m a passionate Software and Web Developer with a strong focus on building reliable, efficient, and user-friendly applications. I specialize in programming, web development, and system functionality, creating practical digital solutions that meet user and business needs.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-slideshow">
+                        <div class="slides">
+                            <img src="images/project1-img1.png" alt="Project 1 - Image 1" class="slide active">
+                            <img src="images/project1-img2.png" alt="Project 1 - Image 2" class="slide">
+                            <img src="images/project1-img3.png" alt="Project 1 - Image 3" class="slide">
+                            <img src="images/project1-img4.png" alt="Project 1 - Image 4" class="slide">
+                        </div>
+                        <button class="slide-arrow prev" onclick="changeSlide(this, -1)">❮</button>
+                        <button class="slide-arrow next" onclick="changeSlide(this, 1)">❯</button>
+                        <div class="slide-dots"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>MindMotion</h3>
+                        <p>MindMotion is an Android-based interactive application that uses motion tracking and cognitive activities, created using Godot Engine with MediaPipe pose estimation integration.</p>
+                    </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates">
+        <div class="container">
+            <h2>Certificates</h2>
+            <div class="cert-list">
+                <div class="cert-item">
+                    <img src="images/certificate1.jpg" alt="Certificate 1" class="cert-image">
+                    <div class="cert-details">
+                        <h3>ITSC2026: CAPSTONE PROJECT EXPO.</h3>
+                        <p><strong>Issuing Organization:</strong>College of Sciences, Technology and Communication, Inc.</p>
+                        <p><strong>Date:</strong> November 2025</p>
+                    </div>
+                </div>
+                
+                <!-- Add more certificates as needed -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <div class="contact-buttons">
+                <a href="https://www.facebook.com/lander.estrellado.7" class="btn contact-btn">FB</a>
+                <a href="https://www.linkedin.com/in/lander-estrellado-2b08713a2/" target="_blank" class="btn contact-btn">LinkedIn</a>
+                <a href="https://github.com/landerestrellado" target="_blank" class="btn contact-btn">GitHub</a>
+                <a href="files/your-cv.pdf" class="btn contact-btn cv-btn" download>Download My CV</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Lander Estrellado. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
